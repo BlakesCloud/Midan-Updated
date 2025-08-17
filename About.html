@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=" name="viewport"/>
+<title>About Us</title>
+  <!-- for icons  -->
+<link rel="stylesheet" href="css/material-icons.css">
+<link rel="stylesheet" href="ion.rangeSlider.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style>
+        body {
+            font-family:'Playfair',Playfair+Display, serif;
+            background-color: rgba(253, 217, 97, 0.3);
+        }.icon-bg-custom
+         {
+            background-color: rgba(253, 217, 97, 0.3);
+        }
+        .footer-section-style-1 {
+    background: #443b33;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 3rem;
+}
+
+@media (min-width: 1800px) {
+    .footer-section-style-1 {
+        border-radius: 75px;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: 30px;
+    }
+}
+
+.footer-top {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px;
+    border-bottom: 2px solid #fff;
+}
+
+@media (min-width: 576px) {
+    .footer-top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.footer-contact-items {
+    margin-right: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 576px) {
+    .footer-contact-items {
+        text-align: left;
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 768px) {
+    .footer-contact-items {
+        margin-right: 50px;
+    }
+}
+
+.footer-contact-items a {
+    font-size: 15px;
+    font-weight: 500;
+    color: #f1683a;
+    display: flex;
+    align-items: center;
+    display: inline-block;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+@media (min-width: 576px) {
+    .footer-contact-items a {
+        margin-right: 15px;
+        margin-bottom: 0;
+    }
+}
+
+@media (min-width: 768px) {
+    .footer-contact-items a {
+        margin-right: 55px;
+        margin-bottom: 0;
+        font-size: 18px;
+    }
+}
+
+.footer-contact-items a .icon-svg {
+    font-size: 20px;
+    color: #b86f27 !important;
+    padding-right: 10px;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-social a {
+    margin-right: 25px;
+}
+
+.footer-social a:last-child {
+    margin-right: 0;
+}
+
+.footer-center {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin: 1rem 1rem 1rem;
+}
+
+@media (min-width: 768px) {
+    .footer-center {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+}
+
+.footer-widgets-items {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-row-gap: 10px;
+}
+
+@media (min-width: 768px) {
+    .footer-widgets-items {
+        justify-items: flex-start;
+        grid-template-columns: repeat(4, 1fr);
+        grid-row-gap: 35px;
+    }
+}
+
+.footer-widgets-single-items .title {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 27px;
+    position: relative;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .footer-widgets-single-items .title {
+        display: block;
+    }
+}
+
+.footer-widgets-single-items .title::after {
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 2px;
+    border-radius: 100px;
+    background: #e0d7cc;
+    left: 0;
+    bottom: -6px;
+}
+
+.footer-widgets-single-items .collapsed-title {
+    display: block;
+    cursor: pointer;
+    padding: 15px 35px;
+    border-radius: 5px;
+    background: #3a2e2e;
+    position: relative;
+    margin-bottom: 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    .footer-widgets-single-items .collapsed-title {
+        display: none;
+    }
+}
+
+.footer-widgets-single-items .collapsed-title::after {
+    position: absolute;
+    font-family: "Material Icons Round";
+    content: "\e15b";
+    font-size: 20px;
+    font-weight: 700;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 35px;
+}
+
+.footer-widgets-single-items .collapsed-title.collapsed::after {
+    content: "\e145";
+}
+
+.footer-widgets-single-items .widget-collapse-body {
+    border-radius: 10px;
+    background: #3a2e2e;
+}
+
+@media (min-width: 768px) {
+    .footer-widgets-single-items .widget-collapse-body {
+        display: block;
+        padding: 0;
+        border-radius: 0;
+        background: none;
+    }
+}
+
+.footer-widgets-single-items .footer-nav {
+    font-size: 16px;
+    padding: 15px 30px;
+}
+
+@media (min-width: 768px) {
+    .footer-widgets-single-items .footer-nav {
+        padding: 0;
+    }
+}
+
+.footer-widgets-single-items .footer-nav li {
+    margin-bottom: 10px;
+    list-style: none;
+    text-decoration: none;
+}
+
+.footer-widgets-single-items .footer-nav li:last-child {
+    margin-bottom: 0px;
+}
+
+.footer-widgets-single-item--light .title, .footer-widgets-single-item--light .collapsed-title, .footer-widgets-single-item--light .collapsed-title::after {
+    color: #b86f27;
+}
+
+.footer-widgets-single-item--light .footer-nav a {
+    color: #E76F51;
+    list-style: none;
+    text-decoration: none;
+}
+
+.footer-widgets-single-item--light .footer-nav a:hover {
+    color: #e0d7cc;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+}
+
+@media (min-width: 768px) {
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+.footer-bottom .copyright-text {
+    color: #7b4b38;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+.footer-bottom .copyright-text a{
+    color: #7b4b38;
+}
+
+@media (min-width: 768px) {
+    .footer-bottom .copyright-text {
+        margin-bottom: 0;
+    }
+}
+
+.footer-bottom .copyright-text::after {
+    position: absolute;
+    content: "";
+    top: -30px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #fff;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .footer-bottom .copyright-text::after {
+        display: block;
+    }
+}
+
+.footer-bottom .copyright-text .material-icons {
+    font-size: 16px;
+    color: red;
+    padding: 0 5px;
+}
+
+.footer-bottom .payment-logo {
+    text-align: center;
+    width: 80%;
+}
+
+@media (min-width: 768px) {
+    .footer-bottom .payment-logo {
+        width: auto;
+        text-align: right;
+    }
+}
+
+
+</style>
+</head>
+<body class="bg-whitesmoke">
+<header class="bg-whitesmoke py-4 shadow-sm">
+<div class="container mx-auto px-6 flex justify-between items-center">
+<div class="flex items-center">
+<h1 class="text-2xl font-bold text-gray-800">MIDAN CROCHET</h1>
+</div>
+<nav class="space-x-6 text-gray-600">
+<a class="hover:text-gray-800 font-semibold" href="Home.html">HOME</a>
+<a class="text-gray-800 font-semibold" href="About.html">ABOUT</a>
+<a class="hover:text-gray-800 font-semibold inline-flex items-center" href="Shop.html">SHOP <span class="material-icons text-sm ml-1">expand_more</span></a>
+<a class="hover:text-gray-800 font-semibold inline-flex items-center" href="contact.html">CONTACTS <span class="material-icons text-sm ml-1">expand_more</span></a>
+<a class="hover:text-gray-800 font-semibold inline-flex items-center" href="Blog.html">BLOG<span class="material-icons text-sm ml-1">expand_more</span></a>
+</nav>
+<a class="bg-gray-800 text-white px-6 py-2 rounded-lg font-semibold hover:bg-gray-700 transition duration-300" href="contact.html">Contact Us</a>
+</div>
+</header>
+<section class="bg-yellow-500 py-20 relative overflow-hidden">
+<div class="absolute top-10 right-20 opacity-50">
+<span class="material-icons text-gray-800" style="font-size: 16px;">brightness_5</span>
+</div>
+<div class="absolute top-16 right-32 opacity-50">
+<span class="material-icons text-gray-800" style="font-size: 10px;">radio_button_unchecked</span>
+</div>
+<div class="absolute top-24 right-16 opacity-50">
+<span class="material-icons text-gray-800" style="font-size: 12px;">star_outline</span>
+</div>
+<div class="container mx-auto px-6 text-center">
+<h2 class="text-5xl font-bold text-gray-800 mb-4">About us</h2>
+<p class="text-gray-700 text-2xl mx-auto">
+                CROCHET IS BAE!The joy of wearing a handmade piece is beyond explanation. From birthday gifts to custom pieces WE love making products from our clients imagination in line with the current fashion trends.
+            </p>
+</div>
+</section>
+<section class="py-16 bg-gray-80">
+<div class="container mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<img alt="collaborations" class="rounded-xl shadow-lg w-full h-64 object-cover" src="MIDAN/bag.jpg"/>
+<img alt="exquisite piece" class="rounded-xl shadow-lg w-full h-64 object-cover" src="MIDAN/dress model.jpg"/>
+<img alt="crochet buddies" class="rounded-xl shadow-lg w-full h-64 object-cover" src="MIDAN/top crochet.jpg"/>
+<img alt="satisfied clients" class="rounded-xl shadow-lg w-full h-64 object-cover" src="MIDAN/crop top model.jpg"/>
+</div>
+</div>
+</section>
+<section class="py-20 bg-yellow-300">
+<div class="container mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h3 class="text-4xl font-bold text-gray-800 mb-6">We make sure your idea &amp; creation are implemented properly</h3>
+<p class="text-gray-600 mb-4 font-semibold text-2xl">
+                        From acquisition of the fibre to the knitting pattern, each and every process of the design is enhanced with love and a creative mind ,to maximise customer satisfaction.
+                    </p>
+</div>
+<div>
+<p class="text-gray-600 font-semibold text-2xl">
+                   We also collaborate with various other partners in the creation of all round products and also to adhere to deadlines.WE ARE because YOU ARE!
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-300">
+<div class="container mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="relative">
+<img alt="Socialy Founder" class="rounded-l shadow-l w-full" src="MIDAN/cardigan model.jpg"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white py-5 rounded-xl shadow-2xl w-3/4 text-center">
+<p class="text-gray-700 italic text-lg mb-2">"Making an impact, together"</p>
+<p class="text-gray-800 font-semibold">MIDAN CROCHET Founder</p>
+</div>
+</div>
+<div class="pt-16 md:pt-0">
+<h3 class="text-4xl font-bold text-gray-800 mb-6">We empower you to actualise your dreams</h3>
+<p class="text-gray-600 mb-6 text-2xl">
+                        It's never too late to get started. We also offer high end classes to beginner crochet artists. Visit our socials for more information. For those interested in partnering with us on matters logistics and the likes, feel free to reach us.
+                    </p>
+<div class="bg-white p-6 rounded-lg shadow-md">
+<p class="text-gray-600 italic text-2xl">
+                            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation"
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-white relative">
+<div class="absolute top-10 left-20 opacity-50">
+<span class="material-icons text-yellow-500" style="font-size: 16px;">scatter_plot</span>
+</div>
+<div class="absolute bottom-10 right-20 opacity-50">
+<span class="material-icons text-yellow-500" style="font-size: 12px;">flare</span>
+</div>
+<div class="container mx-auto px-6 text-center">
+<h2 class="text-4xl font-bold text-gray-800 mb-4">We are transforming the fashion industry</h2>
+<p class="text-gray-600 max-w-2xl mx-auto mb-16 text-2xl">
+                We are awakening the long lost generational knowledge of textile creation that values timely and creative implementation of ashion designs.Join us and follow us through our social handles as we unlock the unimaginable with handmade!
+            </p>
+<div class="grid md:grid-cols-3 gap-10">
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+<div class="icon-bg-custom inline-flex p-4 rounded-full mb-6">
+<span class="material-icons text-yellow-600" style="font-size: 36px;">groups</span>
+</div>
+<h4 class="text-2xl font-semibold text-gray-800 mb-2">Collaborations</h4>
+<p class="text-gray-600 text-xl font-semibold text-sm">
+                        We welcome young upcoming crochet buddies in creation and even inspiration of the ideas.
+                    </p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+<div class="icon-bg-custom inline-flex p-4 rounded-full mb-6">
+<span class="material-icons text-yellow-600" style="font-size: 40px;">track_changes</span>
+</div>
+<h4 class="text-2xl font-semibold text-gray-800 mb-2">Target Oriented</h4>
+<p class="text-gray-600 text-xl font-semibold text-sm">
+                        We endeavour to create your dreams in the shortest span of time possible.
+                    </p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+<div class="icon-bg-custom inline-flex p-4 rounded-full mb-6">
+<span class="material-icons text-yellow-600" style="font-size: 36px;">verified</span>
+</div>
+<h4 class="text-2xl font-semibold text-gray-800 mb-2">Quality Guarantee</h4>
+<p class="text-gray-600 text-xl font-semibold text-sm">
+                        We are inclined to give you the best there is through carefully selecting the knitting pattern and the wool texture for durability!.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+ <!-- footer section starts  -->
+    <footer class="footer-section footer-section-style-1 section-top-gap-120">
+        <div class="box-wrapper">
+            <div class="footer-wrapper section-fluid-270">
+                <div class="container-fluid">
+
+                    <div class="footer-top">
+                        <div class="footer-top-left">
+                            <div class="footer-contact-items">
+                                <a href="tel:+254740305296" class="icon-left">
+                                    <img src="img/icons/icon-ios-call-dark.svg" alt="" class="icon-svg">
+                                    +254740305296
+                                </a>
+                                <a href="mailto: midanryam@gmail.com" class="icon-left">
+                                    <img src="img/icons/icon-mail-open-dark.svg" alt="" class="icon-svg">
+                                    midanryam@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                        <div class="footer-top-right">
+                            <div class="footer-social">
+                                <a href="#">
+                                    <img src="img/icons/icon-facebook-f-dark.svg" alt="" class="icon-svg">
+                                </a>
+                                <a href="#">
+                                    <img src="img/icons/icon-dribbble-dark.svg" alt="" class="icon-svg">
+                                </a>
+                                <a href="#">
+                                    <img src="img/icons/icon-pinterest-p-dark.svg" alt="" class="icon-svg">
+                                </a>
+                                <a href="#">
+                                    <img src="img/icons/icon-twitter-dark.svg" alt="" class="icon-svg">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="footer-center">
+                        <div class="footer-widgets-items">
+                            <div class="footer-widgets-single-items footer-widgets-single-item--light">
+                                <h5 class="title">Product</h5>
+                                <h5 class="collapsed-title collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#dividerId-1">Product</h5>
+                                <div class="widget-collapse-body collapse" id="dividerId-1">
+                                    <ul class="footer-nav">
+                                        <li><a href="shop.html">Men</a></li>
+                                        <li><a href="shop.html">Women</a></li>
+                                        <li><a href="shop.html">Kids</a></li>
+                                        <li><a href="shop.html">Home & Living</a></li>
+                                        <li><a href="shop.html">Accesories</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-widgets-single-items footer-widgets-single-item--light">
+                                <h5 class="title">Offer</h5>
+                                <h5 class="collapsed-title collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#dividerId-2">Offer</h5>
+                                <div class="widget-collapse-body collapse" id="dividerId-2">
+                                    <ul class="footer-nav">
+                                        <li><a href="#">Gift Cards</a></li>
+                                        <li><a href="#">Insider Points</a></li>
+                                        <li><a href="#">Coupons</a></li>
+                                        <li><a href="Blog.html">Birthday Special</a></li>
+                                        <li><a href="Blog.html">Festive Season</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-widgets-single-items footer-widgets-single-item--light">
+                                <h5 class="title">Information</h5>
+                                <h5 class="collapsed-title collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#dividerId-3">Information</h5>
+                                <div class="widget-collapse-body collapse" id="dividerId-3">
+                                    <ul class="footer-nav">
+                                        <li><a href="contact.html">Contact Us</a></li>
+                                        <li><a href="Home.html">FAQ</a></li>
+                                        <li><a href="#">T&C</a></li>
+                                        <li><a href="#">Terms of Use</a></li>
+                                        <li><a href="#">Track Orders</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-widgets-single-items footer-widgets-single-item--light">
+                                <h5 class="title">Useful Links</h5>
+                                <h5 class="collapsed-title collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#dividerId-4">Useful Links</h5>
+                                <div class="widget-collapse-body collapse" id="dividerId-4">
+                                    <ul class="footer-nav">
+                                        <li><a href="#">Shipping</a></li>
+                                        <li><a href="#">Cancellation</a></li>
+                                        <li><a href="#">Returns</a></li>
+                                        <li><a href="#">Careers</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom">
+                        <p class="copyright-text">Copyrighted&copy; 2025. <a href="#">Midan Crochet</a></p>
+                        <a href="#" class="payment-logo">
+                            <img src="img/logo/payment-logo.png" alt="" class="img-fluid">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer section ends -->
+
+</body>
+</html>
